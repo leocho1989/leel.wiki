@@ -65,7 +65,7 @@
         replies: {
             1: {
                 id: 1,
-                parentYipId: 10,
+                parentleelId: 10,
                 body: "Very good!",
                 authorId: 3,
                 likes: 2,
@@ -73,7 +73,7 @@
             },
             2: {
                 id: 2,
-                parentYipId: 11,
+                parentleelId: 11,
                 body: "Thank you!",
                 authorId: 1,
                 likes: 2,
@@ -81,7 +81,7 @@
             },
             3: {
                 id: 3,
-                parentYipId: 12,
+                parentleelId: 12,
                 body: "Hve a good one!",
                 authorId: 2,
                 likes: 2,
