@@ -17,6 +17,9 @@
 * index on `email, unique:true`
 * index on `session_token, unique:true`
 
+* leelers has many leels
+* leelers has many likes
+
 ## leels
 
 ***
@@ -30,6 +33,9 @@
 | `updated_at`  | datetime | not null |
 * `author_id` references `users(leelers)`
 * index on `author_id`
+
+* leels has many likes
+* leels belongs to a leeler
 
 ## Likes
 
@@ -46,3 +52,6 @@
 * `leel_id` references `leels`
 * index on `user_id, unique:true`
 * index on `leel_id, unique:true`
+
+* like belongs to a leeler
+* like belongs to a leel
