@@ -5,7 +5,7 @@ leel is a clone website of [Tumblr](https://www.tumblr.com/), Tumblr is an Ameri
 
 ### 2.Authentication (1.5 days)
 * Index page will show sign-up/log-in link for visitors, or show recommended new leels page for logged in users.
-* Logged in users can use website features, such as post leels, edit leels, edit profile, search information etc.
+* Logged in users can use website features, such as post leels, read leels, update leels, delete leels, edit profile, search information etc.
 * Visitors can click on demo account sign-in for using the website when they don't want to sign up for a new account.
 * Visitors can use email address, password, blog name to create a new account, age is optional.
 * Errors will show when visitors put wrong input for sign-up process or log-in process.
