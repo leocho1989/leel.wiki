@@ -32,7 +32,7 @@
 **replies**
 * `GET /api/users/:user_id/replies` shows a user's replies
 * `GET /api/replies/:id` shows info on a specific reply
-* `GET /api/leels/:leel_id/replies` create a new reply on a leel
+* `POST /api/leels/:leel_id/replies` create a new reply on a leel
 * `PATCH /api/replies/:id` edit a specific reply
 * `DELETE /api/replies/:id` deletes a reply
 
