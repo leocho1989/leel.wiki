@@ -17,10 +17,10 @@
 * index on `email, unique:true`
 * index on `session_token, unique:true`
 
-* leelers has many leels
+* leelers has many leel_posts
 * leelers has many likes
 
-## leels
+## leel_posts
 
 ***
 
@@ -34,8 +34,8 @@
 * `author_id` references `users(leelers)`
 * index on `author_id`
 
-* leels has many likes
-* leels belongs to a leeler
+* leel_posts has many likes
+* leel_posts belongs to a leeler
 
 ## Likes
 
@@ -54,4 +54,4 @@
 * index on `leel_id, unique:true`
 
 * like belongs to a leeler
-* like belongs to a leel
+* like belongs to a leel_post
