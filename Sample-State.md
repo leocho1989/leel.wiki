@@ -82,7 +82,7 @@
             3: {
                 id: 3,
                 parentleelId: 12,
-                body: "Hve a good one!",
+                body: "Have a good one!",
                 authorId: 2,
                 likes: 2,
                 createdAt: "2021-06-15T15:15:15.000Z"
