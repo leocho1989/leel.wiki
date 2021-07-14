@@ -13,6 +13,7 @@ leel is a clone website of [Tumblr](https://www.tumblr.com/), Tumblr is an Ameri
 ### 3.leels(Posts form for various post types) (2 days)
 * Users can create new and different types of leels on main page.
 * Main page will show recent new leels created by different users.
+* Click on the user's name will show the user's page with all the leels from that user.
 
 ### 4.Likes (1.5 days)
 * Users can like leels
@@ -33,9 +34,6 @@ leel is a clone website of [Tumblr](https://www.tumblr.com/), Tumblr is an Ameri
 
 ### Releel(Reblog)
 * Users can releel other leeler's leels.
-
-### User show page (blog)
-* Click on the user's name will show the user's page with all the leels from that user.
 
 ### Tags
 *User can add tag for leel.
