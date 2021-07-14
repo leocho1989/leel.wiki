@@ -13,7 +13,7 @@ leel is a clone website of [Tumblr](https://www.tumblr.com/), Tumblr is an Ameri
 ### 3.leels(Posts form for various post types) (2 days)
 * Users can create new and different types of leels on main page.
 * Main page will show recent new leels created by different users.
-* Click on the user's name will show the user's page with all the leels from that user.
+
 
 ### 4.Likes (1.5 days)
 * Users can like leels
@@ -22,11 +22,12 @@ leel is a clone website of [Tumblr](https://www.tumblr.com/), Tumblr is an Ameri
 
 ### 5.Follows & Notes(Replies) (2 days)
 * Users can follow other leelers(users).
-* Users can see who are they following.
+* Users can see who are they following on user show page.
+* Hover on the user's name will show the user's mini page with followers count.
 * Users can leave notes under leels.
 
 ### 6. Search (2 days)
-* Users can search leels and leelers from the search bar, search bar will show leels and leelers result.
+* Users can search leelers from the search bar, search bar will show leelers result.
 
 ### 7. ReadME (0.5 days)
 
