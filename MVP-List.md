@@ -20,14 +20,14 @@ leel is a clone website of [Tumblr](https://www.tumblr.com/), Tumblr is an Ameri
 * Users can check liked leels in like page.
 * Every leel shows how many likes it has.
 
-### 5.Follows & Notes(Replies) (2 days)
+### 5.Follows  (2 days)
 * Users can follow other leelers(users).
 * Users can see who are they following on user show page.
 * Hover on the user's name will show the user's mini page with followers count.
-* Users can leave notes under leels.
 
-### 6. Search (2 days)
+### 6. Search & Notes(Replies) (2 days)
 * Users can search leelers from the search bar, search bar will show leelers result.
+* Users can leave notes under leels.
 
 ### 7. ReadME (0.5 days)
 
